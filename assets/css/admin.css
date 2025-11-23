@@ -1,0 +1,189 @@
+/* General Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f5ff;
+}
+
+/* Admin Container */
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #FF6F5E; /* updated */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.sidebar-logo {
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar-logo i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #fff3f8;
+}
+
+.sidebar-logo h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+
+.sidebar-menu li {
+    margin: 10px 0;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar-menu a i {
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: #E65A4B; /* updated hover */
+}
+
+/* Main Content */
+.dashboard-content {
+    flex: 1;
+    padding: 30px;
+    background: #f9f5ff;
+}
+
+/* Header */
+.dashboard-header {
+    margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+    font-size: 28px;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-header h2 i {
+    margin-right: 10px;
+    color: #FF6F5E; /* updated */
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #FF6F5E; /* updated */
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Card Button */
+.card-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #FF6F5E; /* updated */
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: #E65A4B; /* updated hover */
+}
+
+/* Logout */
+.logout {
+    margin-top: auto;
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    background: #E65A4B; /* updated */
+    margin: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #CC503F; /* slightly darker hover */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+    .sidebar-menu {
+        display: flex;
+        flex-direction: row;
+        margin: 0;
+    }
+    .sidebar-menu li {
+        margin: 0 10px;
+    }
+}

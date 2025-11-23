@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7ff;
+    margin: 0;
+}
+
+/* Login Box */
+.login-box {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    margin: 100px auto;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 10px;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #FF6F5E; /* updated */
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #E65A4B; /* updated hover */
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+/* Dashboard */
+.topbar {
+    background: #FF6F5E; /* updated */
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logout-btn {
+    color: white;
+    text-decoration: none;
+    background: #E65A4B; /* updated hover-like color */
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.dashboard-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
